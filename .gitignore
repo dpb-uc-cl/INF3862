@@ -1,4 +1,18 @@
-datos/LEEME.md
+# Datos generados por el pipeline
 datos/foodcom/*
 datos/wearable/*
+/datos/benchmark/
+/datos/silver/
+/datos/gold/
+
+# Archivos temporales
+/tmp/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+
 src/*
