@@ -19,4 +19,4 @@ src/*
 
 /datos/E3/
 .virtual_documents/
-mlruns/**
+**/mlruns/**
