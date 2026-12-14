@@ -18,3 +18,5 @@ __pycache__/
 src/*
 
 /datos/E3/
+.virtual_documents/
+mlruns/**
